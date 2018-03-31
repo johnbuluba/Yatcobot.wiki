@@ -1,7 +1,3 @@
-======================
-Command Line Arguments
-======================
-
 Yatcobot supports a number of command line arguments for configuration
 during launch
 
